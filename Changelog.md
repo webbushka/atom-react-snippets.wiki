@@ -1,9 +1,9 @@
 ## v0.3.0
-Adding four new snippets
-`React: constructor(props)`
-`React: class Foo extends Bar`
-`React: Class.propTypes = { ... }`
-`React: class skeleton`
+Adding four new snippets  
+[React: constructor(props)](https://github.com/webbushka/atom-react-snippets/wiki/React-Snippets#react-constructorprops---_cns)  
+[React: class Foo extends Bar](https://github.com/webbushka/atom-react-snippets/wiki/React-Snippets#react-class-foo-extends-bar---_clss)  
+[React: Class.propTypes = { ... }](https://github.com/webbushka/atom-react-snippets/wiki/React-Snippets#react-classproptypes-------_cpt)  
+[React: class skeleton](https://github.com/webbushka/atom-react-snippets/wiki/React-Snippets#react-class-skeleton---_cer)  
 
 also refactored the lifecycle functions to default to ES2015 class syntax an example would be
 ```
