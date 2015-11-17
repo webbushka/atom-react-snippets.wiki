@@ -3,5 +3,5 @@ Atom Snippets for React, React Router and Flux
 
 [Changelog](https://github.com/webbushka/atom-react-snippets/wiki/Changelog)  
 [React Snippet List](https://github.com/webbushka/atom-react-snippets/wiki/React-Snippets)  
-[Flux Snippet List]()  
-[Router Snippet List]()  
+[Flux Snippet List](https://github.com/webbushka/atom-react-snippets/wiki/Flux-Snippets)  
+[Router Snippet List](https://github.com/webbushka/atom-react-snippets/wiki/Router-Snippets)  
