@@ -1,58 +1,58 @@
-## React: componentDidMount() { ... } - `_cdm`
+### React: componentDidMount() { ... } - `_cdm`
 ```
 componentDidMount() {
   
 }
 ```
 
-## React: componentDidUpdate(pp, ps) { ... } - `_cdup`
+### React: componentDidUpdate(pp, ps) { ... } - `_cdup`
 ```
 componentDidUpdate(prevProps, prevState) {
   
 }
 ```
 
-## React: componentWillMount() { ... } - `_cwm`
+### React: componentWillMount() { ... } - `_cwm`
 ```
 componentWillMount() {
   
 }
 ```
 
-## React: componentWillReceiveProps(np) { ... } - `_cwr`
+### React: componentWillReceiveProps(np) { ... } - `_cwr`
 ```
 componentWillReceiveProps(nextProps) {
   
 }
 ```
 
-## React: componentWillUnmount() { ... } - `_cwun`
+### React: componentWillUnmount() { ... } - `_cwun`
 ```
 componentWillUnmount() {
   
 }
 ```
 
-## React: componentWillUpdate(np, ns) { ... } - `cwu`
+### React: componentWillUpdate(np, ns) { ... } - `cwu`
 ```
 componentWillUpdate(nextProps, nextState) {
   
 }
 ```
 
-## React: cx({ ... }) - `_cx`
+### React: cx({ ... }) - `_cx`
 ```
 cx({
   : 
 });
 ```
 
-## React: forceUpdate(...) - `_fup`
+### React: forceUpdate(...) - `_fup`
 ```
 forceUpdate(callback);
 ```
 
-## React: getDefaultProps() { return {...} } - `_gdp`
+### React: getDefaultProps() { return {...} } - `_gdp`
 ```
 getDefaultProps() {
   return {
@@ -61,7 +61,7 @@ getDefaultProps() {
 },
 ```
 
-## React: getInitialState() { return {...} } - `_gis`
+### React: getInitialState() { return {...} } - `_gis`
 ```
 getInitialState() {
   return {
@@ -70,31 +70,31 @@ getInitialState() {
 },
 ```
 
-## React: isMounted() - `_ism`
+### React: isMounted() - `_ism`
 ```
 isMounted()
 ```
 
-## React: Class.propTypes = { ... } - `_cpt`
+### React: Class.propTypes = { ... } - `_cpt`
 ```
 .PropTypes = {
   : React.PropTypes.string
 }},
 ```
 
-## React: propTypes { ... } - `_pt`
+### React: propTypes { ... } - `_pt`
 ```
 propTypes: {
   : React.PropTypes.string
 },
 ```
 
-## React: React.PropTypes. - `_rpt`
+### React: React.PropTypes. - `_rpt`
 ```
 React.PropTypes.
 ```
 
-## React: class skeleton - `_cer`
+### React: class skeleton - `_cer`
 ```
 'use strict';
 import React from 'react';
@@ -112,7 +112,7 @@ class  extends React.Component {
 export default ;
 ```
 
-## React: createClass skeleton - `_rcc`
+### React: createClass skeleton - `_rcc`
 ```
 'use strict';
 import React from 'react';
@@ -128,7 +128,7 @@ export default React.createClass({
 });
 ```
 
-## React: render() { return ... } - `_ren`
+### React: render() { return ... } - `_ren`
 ```
 render() {
   return (
@@ -137,36 +137,36 @@ render() {
 }
 ```
 
-## React: setState({ ... }) - `_sst`
+### React: setState({ ... }) - `_sst`
 ```
 this.setState({
   : 
 });
 ```
 
-## React: shouldComponentUpdate(np, ns) { ... } - `_scu`
+### React: shouldComponentUpdate(np, ns) { ... } - `_scu`
 ```
 shouldComponentUpdate(nextProps, nextState) {
   
 }
 ```
 
-## React: this.props. - `_props`
+### React: this.props. - `_props`
 ```
 this.props.
 ```
 
-## React: this.state. - `_state`
+### React: this.state. - `_state`
 ```
 this.state.
 ```
 
-## React: render(component, container, [callback]) - `_rrc`
+### React: render(component, container, [callback]) - `_rrc`
 ```
 React.render(< />, document.body, callback);
 ```
 
-## React: constructor(props) - `_cns`
+### React: constructor(props) - `_cns`
 ```
 constructor(props) {
   super(props);
@@ -174,7 +174,7 @@ constructor(props) {
 }
 ```
 
-## React: class Foo extends Bar - `_clss`
+### React: class Foo extends Bar - `_clss`
 ```
 class Foo extends React.Component {
   render() {
