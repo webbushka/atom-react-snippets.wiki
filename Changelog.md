@@ -1,9 +1,11 @@
 ## v0.3.0
-Adding four new snippets  
+Adding four new React snippets  
 [React: constructor(props)](https://github.com/webbushka/atom-react-snippets/wiki/React-Snippets#react-constructorprops---_cns)  
 [React: class Foo extends Bar](https://github.com/webbushka/atom-react-snippets/wiki/React-Snippets#react-class-foo-extends-bar---_clss)  
 [React: Class.propTypes = { ... }](https://github.com/webbushka/atom-react-snippets/wiki/React-Snippets#react-classproptypes-------_cpt)  
 [React: class skeleton](https://github.com/webbushka/atom-react-snippets/wiki/React-Snippets#react-class-skeleton---_cer)  
+
+Updated [Flux AppDispatcher](https://github.com/webbushka/atom-react-snippets/wiki/Flux-Snippets#flux-appdispatcher---_fad) key to be `_fad` instead of `fd`
 
 also refactored the lifecycle functions to default to ES2015 class syntax an example would be
 ```
