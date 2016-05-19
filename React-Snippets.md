@@ -33,7 +33,7 @@ componentWillUnmount() {
 }
 ```
 
-### React: componentWillUpdate(np, ns) { ... } - `cwu`
+### React: componentWillUpdate(np, ns) { ... } - `_cwu`
 ```
 componentWillUpdate(nextProps, nextState) {
   
