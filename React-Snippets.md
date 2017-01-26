@@ -197,3 +197,8 @@ class Foo extends React.Component {
   }
 }
 ```
+
+### React: dangerouslySetInnerHTML - `_dnghtml `
+```
+dangerouslySetInnerHTML={{__html: ${1}}}
+```
