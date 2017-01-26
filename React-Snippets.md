@@ -1,16 +1,16 @@
 ### React: empty import - `_i`
 ```
-import ${1} from '${2}'
+import ${1} from '${2}';
 ```
 
 ### React: import React - `_ir`
 ```
-import React from 'react'
+import React from 'react';
 ```
 
 ### React: import ReactDOM - `_ird`
 ```
-import ReactDOM from 'react-dom'
+import ReactDOM from 'react-dom';
 ```
 
 ### React: componentDidMount() { ... } - `_cdm`
